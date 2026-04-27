@@ -1,0 +1,178 @@
+@use "@shared/styles/variables" as *;
+
+.root {
+  display: grid;
+  min-height: 100vh;
+
+  @include lg {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.imageSide {
+  display: none;
+  position: relative;
+  overflow: hidden;
+  background: $color-noir;
+  padding: 48px;
+
+  @include lg {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+}
+
+.image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.imageOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(13, 13, 13, 0.85) 0%,
+    rgba(13, 13, 13, 0.5) 50%,
+    rgba(13, 13, 13, 0.9) 100%
+  );
+  z-index: 1;
+}
+
+.brand {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.brandMain {
+  font-family: $font-display;
+  font-size: 1.25rem;
+  letter-spacing: 0.32em;
+  color: $color-text;
+}
+
+.brandSub {
+  font-family: $font-body;
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  color: $color-accent;
+}
+
+.brandMobile {
+  font-family: $font-display;
+  font-size: 1.25rem;
+  letter-spacing: 0.32em;
+  color: $color-text;
+  align-self: flex-start;
+  margin-bottom: 64px;
+
+  @include lg { display: none; }
+}
+
+.quote {
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  max-width: 480px;
+  border-left: 1px solid $color-accent;
+  padding-left: 24px;
+
+  p {
+    font-family: $font-display;
+    font-size: 1.5rem;
+    font-weight: 300;
+    font-style: italic;
+    line-height: 1.4;
+    color: $color-text;
+    margin: 0 0 16px;
+  }
+
+  cite {
+    font-family: $font-body;
+    font-size: 0.78rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: $color-accent;
+    font-style: normal;
+  }
+}
+
+.formSide {
+  display: flex;
+  flex-direction: column;
+  padding: 32px 24px;
+  background: $color-noir;
+
+  @include md {
+    padding: 48px 64px;
+  }
+
+  @include lg {
+    padding: 64px 80px;
+    justify-content: center;
+  }
+}
+
+.formInner {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.eyebrow {
+  font-family: $font-body;
+  font-size: 0.72rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: $color-accent;
+  margin: 0;
+}
+
+.title {
+  font-family: $font-display;
+  font-weight: 300;
+  font-size: clamp(2rem, 3vw + 1rem, 3rem);
+  line-height: 1.1;
+  color: $color-text;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  font-family: $font-body;
+  font-size: 0.95rem;
+  color: $color-text-muted;
+  line-height: 1.6;
+  margin: 8px 0 0;
+}
+
+.content {
+  margin-top: 32px;
+}
+
+.footer {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid $color-border;
+  font-size: 0.9rem;
+  color: $color-text-muted;
+  text-align: center;
+
+  a {
+    color: $color-accent;
+    transition: color $transition-fast;
+
+    &:hover { color: $color-accent-hover; }
+  }
+}

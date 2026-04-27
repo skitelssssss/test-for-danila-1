@@ -1,0 +1,167 @@
+@import "../../shared/styles/variables.scss";
+
+.heading {
+  display: flex;
+  align-items: center;
+  gap: $space-md;
+  margin-bottom: $space-xl;
+  flex-wrap: wrap;
+}
+
+.avatar {
+  width: 80px !important;
+  height: 80px !important;
+  background: $color-text-primary !important;
+  color: $color-bg !important;
+  font-family: $font-display !important;
+  font-size: 28px !important;
+  letter-spacing: 0.05em;
+}
+
+.info {
+  flex: 1;
+  min-width: 200px;
+}
+
+.eyebrow {
+  letter-spacing: 0.3em;
+  color: $color-accent;
+  font-size: 11px;
+}
+
+.name {
+  margin: $space-2xs 0 !important;
+  font-size: 2rem !important;
+}
+
+.logoutBtn {
+  flex-shrink: 0;
+}
+
+.tabs {
+  border-bottom: 1px solid $color-border;
+  margin-bottom: $space-lg !important;
+}
+
+.panel {
+  padding: $space-md 0;
+}
+
+.form {
+  max-width: 720px;
+}
+
+.sectionTitle {
+  font-size: 1.5rem !important;
+  margin-bottom: $space-lg !important;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-md;
+
+  @media (max-width: $breakpoint-sm) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.formActions {
+  margin-top: $space-lg;
+}
+
+.orders {
+  display: flex;
+  flex-direction: column;
+  gap: $space-lg;
+}
+
+.order {
+  border: 1px solid $color-border;
+  padding: $space-md $space-lg;
+}
+
+.orderHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-md;
+  flex-wrap: wrap;
+}
+
+.orderNumber {
+  letter-spacing: 0.2em;
+  color: $color-text-primary;
+  font-size: 12px;
+}
+
+.status {
+  text-transform: capitalize;
+  letter-spacing: 0.1em;
+  font-size: 11px !important;
+}
+
+.status_delivered {
+  background: rgba(212, 165, 116, 0.15) !important;
+  color: $color-accent !important;
+}
+.status_processing {
+  background: $color-bg-soft !important;
+  color: $color-text-secondary !important;
+}
+.status_shipped {
+  background: rgba(212, 165, 116, 0.1) !important;
+  color: $color-accent !important;
+}
+.status_cancelled {
+  background: rgba(180, 90, 90, 0.1) !important;
+  color: $color-error !important;
+}
+
+.orderDivider {
+  margin: $space-md 0 !important;
+  border-color: $color-border !important;
+}
+
+.orderItems {
+  display: flex;
+  flex-direction: column;
+  gap: $space-sm;
+}
+
+.orderItem {
+  display: flex;
+  align-items: center;
+  gap: $space-sm;
+
+  img {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    background: $color-bg-soft;
+  }
+}
+
+.orderItemInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.orderTotal {
+  display: flex;
+  justify-content: space-between;
+  margin-top: $space-md;
+  padding-top: $space-md;
+  border-top: 1px solid $color-border;
+  font-family: $font-display;
+  font-size: 16px;
+  letter-spacing: 0.02em;
+}
+
+.addresses {
+  max-width: 600px;
+}
+
+.addressEmpty {
+  margin-bottom: $space-md !important;
+}

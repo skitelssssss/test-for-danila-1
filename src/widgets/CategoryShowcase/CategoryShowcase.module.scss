@@ -1,0 +1,112 @@
+@use "@shared/styles/variables" as *;
+
+.grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr;
+
+  @include md {
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 24px;
+    min-height: 720px;
+  }
+}
+
+.card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: $color-surface;
+  border: 1px solid $color-border;
+  aspect-ratio: 4 / 5;
+  transition: all $transition-base;
+
+  @include md {
+    aspect-ratio: auto;
+  }
+
+  &:hover {
+    border-color: $color-accent;
+
+    .image {
+      transform: scale(1.06);
+    }
+
+    .cta {
+      color: $color-accent;
+      gap: 12px;
+    }
+  }
+}
+
+.large {
+  @include md {
+    grid-row: span 2;
+    aspect-ratio: auto;
+  }
+}
+
+.imageWrap {
+  position: absolute;
+  inset: 0;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 800ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(13, 13, 13, 0.85) 0%,
+    rgba(13, 13, 13, 0.3) 50%,
+    rgba(13, 13, 13, 0.1) 100%
+  );
+}
+
+.body {
+  position: absolute;
+  inset: 0;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  z-index: 1;
+}
+
+.subtitle {
+  font-family: $font-body;
+  font-size: 0.72rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: $color-accent;
+  margin: 0 0 8px;
+}
+
+.title {
+  font-family: $font-display;
+  font-weight: 400;
+  font-size: clamp(1.75rem, 3vw + 1rem, 3rem);
+  color: $color-text;
+  margin: 0 0 20px;
+  line-height: 1;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: $font-body;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: $color-text;
+  transition: all $transition-fast;
+}

@@ -1,0 +1,203 @@
+@use "@shared/styles/variables" as *;
+
+.footer {
+  background: $color-noir;
+  border-top: 1px solid $color-border;
+  padding: 80px 0 40px;
+  margin-top: auto;
+
+  @include md {
+    padding: 120px 0 48px;
+  }
+}
+
+.top {
+  display: grid;
+  gap: 64px;
+  padding-bottom: 64px;
+  border-bottom: 1px solid $color-border;
+
+  @include lg {
+    grid-template-columns: 1fr 1.4fr;
+    gap: 96px;
+  }
+}
+
+.brandBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.eyebrow {
+  font-family: $font-body;
+  font-size: 0.7rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: $color-accent;
+  margin: 0;
+}
+
+.title {
+  font-family: $font-display;
+  font-weight: 300;
+  font-size: clamp(1.75rem, 3vw + 1rem, 2.75rem);
+  line-height: 1.15;
+  color: $color-text;
+  margin: 0;
+
+  em {
+    color: $color-accent;
+    font-style: italic;
+    font-weight: 400;
+  }
+}
+
+.form {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+
+  @include sm {
+    grid-template-columns: 1fr auto;
+  }
+}
+
+.success {
+  color: $color-success;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.sections {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+
+  @include md {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sectionTitle {
+  font-family: $font-body;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: $color-accent;
+  margin: 0;
+}
+
+.sectionList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sectionLink {
+  font-family: $font-body;
+  font-size: 0.9rem;
+  color: $color-text-muted;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $color-text;
+  }
+}
+
+.bottom {
+  padding-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  text-align: center;
+
+  @include lg {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.logoMain {
+  font-family: $font-display;
+  font-size: 1.1rem;
+  letter-spacing: 0.32em;
+  color: $color-text;
+}
+
+.logoSub {
+  font-family: $font-body;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  color: $color-text-dim;
+}
+
+.social {
+  display: flex;
+  gap: 16px;
+}
+
+.socialLink {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid $color-border-strong;
+  color: $color-text;
+  transition: all $transition-fast;
+
+  &:hover {
+    color: $color-accent;
+    border-color: $color-accent;
+  }
+}
+
+.legal {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+
+  @include lg {
+    align-items: flex-end;
+  }
+
+  p {
+    font-family: $font-body;
+    font-size: 0.78rem;
+    color: $color-text-dim;
+    margin: 0;
+  }
+}
+
+.legalLinks {
+  display: flex;
+  gap: 24px;
+
+  a {
+    font-family: $font-body;
+    font-size: 0.78rem;
+    color: $color-text-muted;
+    transition: color $transition-fast;
+
+    &:hover {
+      color: $color-accent;
+    }
+  }
+}

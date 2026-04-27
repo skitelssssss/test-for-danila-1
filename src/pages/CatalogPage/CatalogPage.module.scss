@@ -1,0 +1,98 @@
+@use "@shared/styles/variables" as *;
+
+.heading {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.eyebrow {
+  letter-spacing: 0.32em;
+  color: $color-accent;
+  font-size: 0.72rem !important;
+  display: block;
+}
+
+.title {
+  margin: 12px 0 16px !important;
+  font-family: $font-display !important;
+  font-size: clamp(2.25rem, 5vw, 3.5rem) !important;
+  font-weight: 300 !important;
+  line-height: 1.1;
+  color: $color-text;
+}
+
+.subtitle {
+  color: $color-text-muted;
+  max-width: 580px;
+  margin: 0 auto !important;
+  font-size: 1rem !important;
+  line-height: 1.7 !important;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  border-top: 1px solid $color-border;
+  border-bottom: 1px solid $color-border;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.toolbarLeft {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.mobileFilterBtn {
+  @include md {
+    display: none !important;
+  }
+}
+
+.count {
+  color: $color-text-muted;
+  letter-spacing: 0.05em;
+}
+
+.sortControl {
+  min-width: 220px;
+
+  @media (max-width: $bp-sm) {
+    width: 100%;
+  }
+}
+
+.layout {
+  display: flex;
+  gap: 56px;
+  align-items: flex-start;
+
+  @media (max-width: $bp-md) {
+    gap: 24px;
+  }
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  min-height: 480px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 32px 20px;
+
+  @media (max-width: $bp-sm) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 8px;
+  }
+
+  @media (max-width: 380px) {
+    grid-template-columns: 1fr;
+  }
+}

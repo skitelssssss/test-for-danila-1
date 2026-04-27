@@ -1,0 +1,33 @@
+@use "@shared/styles/variables" as *;
+
+.root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 24px;
+  gap: 12px;
+  border: 1px solid $color-border;
+}
+
+.icon {
+  font-size: 48px !important;
+  color: $color-error;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-family: $font-display;
+  font-size: 1.75rem;
+  font-weight: 400;
+  color: $color-text;
+  margin: 0;
+}
+
+.message {
+  color: $color-text-muted;
+  max-width: 48ch;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}

@@ -1,0 +1,82 @@
+// ============================================
+// MAISON NOIR — Luxury Design Tokens
+// ============================================
+
+// Colors — strict 5-color luxury palette
+$color-noir: #0d0d0d;          // primary deep black
+$color-onyx: #1a1a1a;          // surface
+$color-graphite: #2a2a2a;      // elevated surface
+$color-champagne: #c9a96e;     // signature gold accent
+$color-ivory: #f5f1ea;         // cream / text on dark
+$color-pearl: #ffffff;         // pure white
+
+// Semantic
+$color-bg: $color-noir;
+$color-surface: $color-onyx;
+$color-surface-2: $color-graphite;
+$color-text: $color-ivory;
+$color-text-muted: rgba(245, 241, 234, 0.6);
+$color-text-dim: rgba(245, 241, 234, 0.4);
+$color-accent: $color-champagne;
+$color-accent-hover: #d4b97a;
+$color-border: rgba(245, 241, 234, 0.08);
+$color-border-strong: rgba(245, 241, 234, 0.16);
+$color-error: #c44545;
+$color-success: #6b8e5a;
+
+// Typography
+$font-display: "Cormorant Garamond", "Times New Roman", serif;
+$font-body: "Inter", -apple-system, "Segoe UI", sans-serif;
+
+// Sizes
+$radius-sm: 2px;
+$radius-md: 4px;
+$radius-lg: 8px;
+
+// Spacing scale
+$space-2xs: 4px;
+$space-xs: 8px;
+$space-sm: 12px;
+$space-md: 16px;
+$space-lg: 24px;
+$space-xl: 32px;
+$space-2xl: 48px;
+$space-3xl: 64px;
+$space-4xl: 96px;
+
+// Breakpoints
+$bp-sm: 640px;
+$bp-md: 768px;
+$bp-lg: 1024px;
+$bp-xl: 1280px;
+$bp-2xl: 1536px;
+
+// Backward-compat aliases (used by some modules)
+$breakpoint-sm: $bp-sm;
+$breakpoint-md: $bp-md;
+$breakpoint-lg: $bp-lg;
+$color-bg-soft: $color-surface;
+$color-text-primary: $color-text;
+$color-text-secondary: $color-text-muted;
+$color-accent-soft: rgba(201, 169, 110, 0.5);
+
+@mixin sm { @media (min-width: $bp-sm) { @content; } }
+@mixin md { @media (min-width: $bp-md) { @content; } }
+@mixin lg { @media (min-width: $bp-lg) { @content; } }
+@mixin xl { @media (min-width: $bp-xl) { @content; } }
+
+// Container
+$container-max: 1440px;
+$container-padding-mobile: 20px;
+$container-padding-tablet: 40px;
+$container-padding-desktop: 80px;
+
+// Transitions
+$transition-fast: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+$transition-base: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+$transition-slow: 600ms cubic-bezier(0.4, 0, 0.2, 1);
+
+// Shadows
+$shadow-soft: 0 8px 32px rgba(0, 0, 0, 0.4);
+$shadow-elevated: 0 16px 48px rgba(0, 0, 0, 0.6);
+$shadow-gold: 0 0 32px rgba(201, 169, 110, 0.15);

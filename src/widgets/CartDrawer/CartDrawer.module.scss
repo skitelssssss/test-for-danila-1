@@ -1,0 +1,177 @@
+@use "@shared/styles/variables" as *;
+
+.root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: $color-noir;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px;
+  border-bottom: 1px solid $color-border;
+  flex-shrink: 0;
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  font-family: $font-display;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: $color-text;
+}
+
+.count {
+  font-family: $font-body;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: $color-text-muted;
+}
+
+.body {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 80px 1fr auto;
+  gap: 16px;
+  padding: 20px 24px;
+  border-bottom: 1px solid $color-border;
+  align-items: flex-start;
+}
+
+.image {
+  width: 80px;
+  height: 100px;
+  object-fit: cover;
+  background: $color-surface;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.brand {
+  font-family: $font-body;
+  font-size: 0.65rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: $color-text-muted;
+  margin: 0;
+}
+
+.name {
+  font-family: $font-display;
+  font-size: 1.1rem;
+  color: $color-text;
+  margin: 0;
+}
+
+.volume {
+  font-family: $font-body;
+  font-size: 0.85rem;
+  color: $color-text-muted;
+  margin: 0 0 8px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid $color-border-strong;
+  padding: 2px;
+
+  span {
+    min-width: 28px;
+    text-align: center;
+    font-family: $font-body;
+    font-size: 0.9rem;
+    color: $color-text;
+  }
+}
+
+.price {
+  font-family: $font-body;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: $color-accent;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.removeBtn {
+  color: $color-text-muted !important;
+
+  &:hover {
+    color: $color-error !important;
+  }
+}
+
+.footer {
+  border-top: 1px solid $color-border;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: $color-surface;
+  flex-shrink: 0;
+}
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  font-family: $font-body;
+  font-size: 0.9rem;
+  color: $color-text-muted;
+
+  span:last-child { color: $color-text; }
+}
+
+.summaryTotal {
+  margin-top: 8px;
+  padding-top: 16px;
+  border-top: 1px solid $color-border;
+  font-size: 1.05rem;
+
+  span {
+    color: $color-text !important;
+    font-weight: 500;
+
+    &:last-child {
+      color: $color-accent !important;
+      font-family: $font-display;
+      font-size: 1.5rem;
+    }
+  }
+}
